@@ -27,7 +27,7 @@ Then open http://127.0.0.1:4173.
 
 ## Before publishing
 
-The privacy policy is **version 3.7, last updated 25 November 2026**. It
+The privacy policy is **version 3.8, last updated 28 November 2026**. Version 3.8 adds live web answers: the question alone goes to Amazon Bedrock (Nova Web Grounding) in the US. It
 replaces version 3.6 (25 November 2026, the Claude expert model for hard
 questions). Version 3.7 turns Talk mode on for every Aforeday Pro subscriber:
 the first-run explanation (stored as a consent record), the 15-minute session
