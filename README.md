@@ -51,8 +51,11 @@ unchanged. Text AI remains Amazon Nova 2 Lite
 `eu.amazon.nova-2-lite-v1:0`, called from `eu-central-1`. Spoken replies
 outside Talk mode still use Amazon Polly in Frankfurt. A request from
 Frankfurt under the EU inference profile may be served in Frankfurt,
-Stockholm, Milan, Spain, Ireland, or Paris. Evening close-out, Share
-capture, and the connectors stay described as switched off. There is no
+Stockholm, Milan, Spain, Ireland, or Paris. Evening close-out and Share
+capture stay described as switched off. Gmail and Slack are optional
+connections: the site says what each one is read for, that mail sent to
+you is not read, that other people’s Slack words are not kept, and that
+sending stays off, including Slack sending. There is no
 visible TODO. An HTML comment still asks counsel about Amazon’s own
 training and retention terms, including the account’s Bedrock
 data-retention mode, before any such sentence is added to the page.
