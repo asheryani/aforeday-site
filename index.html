@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Aforeday — a daily assistant for iPhone</title>
-  <meta name="description" content="Aforeday works from the calendar and reminders on your iPhone. Connect Gmail or Slack to see who is waiting on a reply, in Needs you now and Can wait. It does not send mail or Slack messages.">
+  <title>Aforeday — a daily assistant for iPhone and Android</title>
+  <meta name="description" content="Aforeday works from the calendar on your iPhone or Android phone. Connect Gmail or Slack to see who is waiting on a reply, in Needs you now and Can wait. It does not send mail or Slack messages.">
   <meta name="theme-color" content="#070B16">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Aforeday — a daily assistant for iPhone">
-  <meta property="og:description" content="Calendar and reminders on your iPhone. Connect Gmail or Slack to see who is waiting on a reply. Spoken replies, and drafts for you to approve. It does not send mail or Slack messages.">
+  <meta property="og:title" content="Aforeday — a daily assistant for iPhone and Android">
+  <meta property="og:description" content="Calendar on your iPhone or Android phone. Connect Gmail or Slack to see who is waiting on a reply. Spoken replies, and drafts for you to approve. It does not send mail or Slack messages.">
   <meta property="og:url" content="https://aforeday.com/">
   <meta property="og:image" content="https://aforeday.com/assets/og.jpg">
   <meta property="og:image:width" content="1200">
@@ -45,7 +45,10 @@
         <a href="#features" data-quiet>Features</a>
         <a href="privacy.html">Privacy</a>
         <a href="#pricing" data-quiet>Pricing</a>
-        <a class="nav-cta" href="https://apps.apple.com/app/id6804468993">App Store</a>
+        <div class="nav-stores">
+          <a class="nav-cta" href="https://apps.apple.com/app/id6804468993">App Store</a>
+          <a class="nav-cta" href="https://play.google.com/store/apps/details?id=de.neurotechai.aforeday">Google Play</a>
+        </div>
       </nav>
     </div>
   </header>
@@ -55,17 +58,26 @@
       <div class="hero-sky" aria-hidden="true"></div>
       <div class="wrap">
         <div class="hero-copy">
-          <p class="eyebrow">Daily assistant · iPhone</p>
+          <p class="eyebrow">Daily assistant · iPhone and Android</p>
           <h1 id="hero-title">The day, already in view.</h1>
-          <p class="lede">Aforeday is a daily assistant for iPhone. It works from the calendar and reminders on your phone, keeps places in view, can speak a reply, and prepares drafts for you to approve. Connect Gmail or Slack, and Waiting for you shows who is waiting on a reply.</p>
+          <p class="lede">Aforeday is a daily assistant for iPhone and Android. It works from the calendar on your phone, keeps places in view, can speak a reply, and prepares drafts for you to approve. Connect Gmail or Slack, and Waiting for you shows who is waiting on a reply.</p>
           <div class="actions">
-            <a class="store-badge" href="https://apps.apple.com/app/id6804468993">
+            <a class="store-badge" href="https://apps.apple.com/app/id6804468993" aria-label="Download Aforeday on the App Store">
               <svg viewBox="0 0 18 18" aria-hidden="true" fill="currentColor"><path d="M13.2 9.4c0-1.8 1.5-2.7 1.6-2.8-0.9-1.3-2.2-1.4-2.7-1.5-1.1-0.1-2.2.7-2.8.7s-1.5-.7-2.4-.6c-1.2 0-2.4.7-3 1.9-1.3 2.2-.3 5.5.9 7.3.6.9 1.3 1.9 2.3 1.8.9 0 1.3-.6 2.4-.6s1.4.6 2.4.6 1.6-.9 2.2-1.8c.7-1 1-2 1-2.1-.1 0-1.9-.7-1.9-2.9zM11.5 4.2c.5-.6.8-1.4.7-2.2-.7 0-1.5.5-2 .1-.5.6-.9 1.5-.8 2.3.8.1 1.6-.4 2.1-1z"/></svg>
               <span class="store-copy"><small>Download on the</small><strong>App Store</strong></span>
             </a>
+            <a class="store-badge store-badge-play" href="https://play.google.com/store/apps/details?id=de.neurotechai.aforeday" aria-label="Get Aforeday on Google Play">
+              <svg class="play-mark" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#00C3FF" d="M3.4 2.15c-.55.32-.9.9-.9 1.62v16.46c0 .72.35 1.3.9 1.62L14.05 12 3.4 2.15z"/>
+                <path fill="#00E676" d="M17.18 8.72 14.05 12 3.4 2.15c.42-.28 1.02-.3 1.68.05l12.1 6.52z"/>
+                <path fill="#FFD400" d="M17.18 15.28 5.08 21.8c-.66.35-1.26.33-1.68.05L14.05 12l3.13 3.28z"/>
+                <path fill="#FF3A44" d="M20.55 10.78c.86.5.86 1.94 0 2.44l-3.37 1.82L14.05 12l3.13-3.04 3.37 1.82z"/>
+              </svg>
+              <span class="store-copy"><small>Get it on</small><strong>Google Play</strong></span>
+            </a>
             <a class="btn" href="#features">See what it does</a>
           </div>
-          <p class="fine">Pro Monthly and Pro Annual. No free trial. The price is shown in the app and on the App Store before you subscribe.</p>
+          <p class="fine">Pro Monthly and Pro Annual. No trial period. The price is shown in the app and in the App Store or Google Play before you subscribe.</p>
         </div>
 
         <div class="stage">
@@ -112,17 +124,17 @@
           <article class="card reveal" style="--delay: 40ms">
             <span class="index">02</span>
             <h3>Calendar and reminders.</h3>
-            <p>Both come from your iPhone through Apple EventKit, from the calendars and lists you allow.</p>
+            <p>On iPhone, calendar and reminders come through Apple EventKit, from the calendars and lists you allow. On Android, events come from the calendars you allow.</p>
           </article>
           <article class="card reveal" style="--delay: 80ms">
             <span class="index">03</span>
             <h3>Places, when they matter.</h3>
-            <p>Location is used while you are using the app. Coordinates stay on the iPhone. A leave-by time can be suggested without sending your position.</p>
+            <p>Location is used while you are using the app. Coordinates stay on the phone. A leave-by time can be suggested without sending your position.</p>
           </article>
           <article class="card reveal">
             <span class="index">04</span>
             <h3>On the Lock Screen.</h3>
-            <p>Live Activities can show a meeting that is about to start, or that it is time to leave. A focus session stays on the iPhone.</p>
+            <p>On iPhone, Live Activities can show a meeting that is about to start, or that it is time to leave. On Android, an ongoing notification can show the same. A focus session stays on the phone.</p>
           </article>
           <article class="card reveal" style="--delay: 40ms">
             <span class="index">05</span>
@@ -133,7 +145,7 @@
           <article class="card reveal" style="--delay: 80ms">
             <span class="index">06</span>
             <h3>A focus session.</h3>
-            <p>Starting a focus session keeps that record on the iPhone, with a local notification when it ends. Evening close-out and Share capture are not on.</p>
+            <p>Starting a focus session keeps that record on the phone, with a local notification when it ends. Evening close-out and Share capture are not on.</p>
           </article>
         </div>
       </div>
@@ -192,7 +204,7 @@
           <div class="section-head reveal">
             <p class="eyebrow">Privacy</p>
             <h2 id="privacy-title">In Frankfurt, and on the phone.</h2>
-            <p class="lede">The backend and the AI run on Amazon Web Services in Frankfurt, eu-central-1. Coordinates stay on the iPhone.</p>
+            <p class="lede">The backend and the AI run on Amazon Web Services in Frankfurt, eu-central-1. Coordinates stay on the phone.</p>
           </div>
           <div class="principles">
             <article class="card reveal">
@@ -205,7 +217,7 @@
             </article>
             <article class="card reveal" style="--delay: 120ms">
               <h3>Your places</h3>
-              <p>Location is When In Use only. Coordinates do not leave the iPhone.</p>
+              <p>Location is used only while you are using the app. Coordinates do not leave the phone.</p>
               <p><a href="privacy.html">Read the privacy policy</a></p>
             </article>
           </div>
@@ -218,16 +230,16 @@
         <div class="section-head reveal">
           <p class="eyebrow">Pricing</p>
           <h2 id="pricing-title">Pro Monthly. Pro Annual.</h2>
-          <p class="lede">There is no free trial. Apple bills the subscription. We never see your card. The price is shown in the app and on the App Store before you subscribe.</p>
+          <p class="lede">There is no trial period. Apple or Google Play bills the subscription, depending on the store you use. We never see your card. The price is shown in the app and in the store before you subscribe.</p>
         </div>
         <article class="card plan-card reveal">
           <p class="plan-name">Aforeday Pro</p>
           <h3>Two billing periods. The same subscription.</h3>
           <ul>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Pro Monthly or Pro Annual. No free trial.</span></li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Renews until you cancel, at least 24 hours before the period ends, in your iPhone’s Settings.</span></li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>You keep access until the period you paid for ends. Refunds are requested from Apple.</span></li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Restore Purchases brings a subscription you already have to another iPhone.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Pro Monthly or Pro Annual. No trial period.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Renews until you cancel, at least 24 hours before the period ends, in the App Store or Google Play subscription settings.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>You keep access until the period you paid for ends. Refunds are requested from Apple or Google Play.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Restore Purchases brings a subscription you already have to another phone on the same store account.</span></li>
           </ul>
         </article>
       </div>
@@ -239,13 +251,22 @@
           <path class="horizon-arc" d="M 36 132 Q 500 4 964 132" fill="none" stroke="url(#horizon-arc)" stroke-width="72" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
         <div class="reveal">
-          <p class="eyebrow">On the App Store</p>
+          <p class="eyebrow">On the App Store and Google Play</p>
           <h2 id="close-title">Start with your voice.</h2>
-          <p class="lede">Sign in with Apple or Google, allow the calendars and reminders you want, and connect Gmail or Slack if you want who is waiting on a reply.</p>
+          <p class="lede">Sign in with Apple or Google, allow the calendars you want, and connect Gmail or Slack if you want who is waiting on a reply.</p>
           <div class="actions">
-            <a class="store-badge" href="https://apps.apple.com/app/id6804468993">
+            <a class="store-badge" href="https://apps.apple.com/app/id6804468993" aria-label="Download Aforeday on the App Store">
               <svg viewBox="0 0 18 18" aria-hidden="true" fill="currentColor"><path d="M13.2 9.4c0-1.8 1.5-2.7 1.6-2.8-0.9-1.3-2.2-1.4-2.7-1.5-1.1-0.1-2.2.7-2.8.7s-1.5-.7-2.4-.6c-1.2 0-2.4.7-3 1.9-1.3 2.2-.3 5.5.9 7.3.6.9 1.3 1.9 2.3 1.8.9 0 1.3-.6 2.4-.6s1.4.6 2.4.6 1.6-.9 2.2-1.8c.7-1 1-2 1-2.1-.1 0-1.9-.7-1.9-2.9zM11.5 4.2c.5-.6.8-1.4.7-2.2-.7 0-1.5.5-2 .1-.5.6-.9 1.5-.8 2.3.8.1 1.6-.4 2.1-1z"/></svg>
               <span class="store-copy"><small>Download on the</small><strong>App Store</strong></span>
+            </a>
+            <a class="store-badge store-badge-play" href="https://play.google.com/store/apps/details?id=de.neurotechai.aforeday" aria-label="Get Aforeday on Google Play">
+              <svg class="play-mark" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#00C3FF" d="M3.4 2.15c-.55.32-.9.9-.9 1.62v16.46c0 .72.35 1.3.9 1.62L14.05 12 3.4 2.15z"/>
+                <path fill="#00E676" d="M17.18 8.72 14.05 12 3.4 2.15c.42-.28 1.02-.3 1.68.05l12.1 6.52z"/>
+                <path fill="#FFD400" d="M17.18 15.28 5.08 21.8c-.66.35-1.26.33-1.68.05L14.05 12l3.13 3.28z"/>
+                <path fill="#FF3A44" d="M20.55 10.78c.86.5.86 1.94 0 2.44l-3.37 1.82L14.05 12l3.13-3.04 3.37 1.82z"/>
+              </svg>
+              <span class="store-copy"><small>Get it on</small><strong>Google Play</strong></span>
             </a>
             <a class="btn" href="support.html">Support</a>
           </div>
@@ -261,7 +282,7 @@
           <svg class="brand-mark" viewBox="0 0 1000 200" aria-hidden="true"><path d="M 36 132 Q 500 4 964 132" fill="none" stroke="url(#horizon-arc)" stroke-width="72" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span>aforeday</span>
         </a>
-        <p>A daily assistant for iPhone.</p>
+        <p>A daily assistant for iPhone and Android.</p>
         <p>This site sets no cookies, runs no analytics, and loads nothing from anyone else.</p>
         <p>© 2026 Aforeday</p>
       </div>

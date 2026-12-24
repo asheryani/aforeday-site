@@ -191,6 +191,12 @@ p { margin: 0; }
   align-items: center;
   gap: 0.35rem 1.15rem;
 }
+.nav-stores {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: none;
+}
 .nav a {
   color: var(--text-2);
   text-decoration: none;
@@ -199,6 +205,11 @@ p { margin: 0; }
 }
 .nav a:hover { color: var(--text); }
 .nav a[aria-current="page"] { color: var(--text); }
+.nav a.nav-cta {
+  padding: 0.45rem 1.05rem;
+  color: var(--ink-on-accent);
+}
+.nav a.nav-cta:hover { color: var(--ink-on-accent); }
 
 .nav-cta, .store-badge {
   display: inline-flex;
@@ -215,17 +226,19 @@ p { margin: 0; }
 }
 .nav-cta {
   border-radius: 999px;
-  padding-inline: 1rem;
+  padding-inline: 1.05rem;
   font-weight: 600;
   font-size: 0.92rem;
   border-color: transparent;
   background: linear-gradient(180deg, var(--accent-2), var(--accent));
   color: var(--ink-on-accent) !important;
+  white-space: nowrap;
 }
 .store-badge .store-copy { display: flex; flex-direction: column; }
 .store-badge small { font-size: 0.62rem; letter-spacing: 0.02em; font-weight: 500; color: var(--text-2); }
 .store-badge strong { font-size: 1.02rem; font-weight: 600; letter-spacing: -0.02em; color: var(--text); }
 .store-badge svg, .nav-cta svg { width: 1.05rem; height: 1.05rem; flex: none; }
+.store-badge .play-mark { width: 1.2rem; height: 1.2rem; }
 .nav-cta:hover { filter: brightness(1.06); color: var(--ink-on-accent) !important; }
 .store-badge:hover { border-color: var(--accent-2); color: var(--text) !important; }
 
@@ -653,9 +666,20 @@ body:has(#pause-motion:checked) .horizon-arc { animation: none; opacity: 1; }
 }
 
 @media (max-width: 46rem) {
-  .nav a[data-quiet] { display: none; }
+  .nav a[data-quiet],
+  .nav a[href="privacy.html"],
+  .nav a[href="/privacy.html"] { display: none; }
+  .nav { gap: 0.35rem 0.7rem; }
+  .nav a.nav-cta { font-size: 0.82rem; padding: 0.4rem 0.85rem; min-height: 2.4rem; }
   .actions .store-badge, .actions .btn { width: 100%; }
   .hero h1 { max-width: none; }
+}
+
+@media (max-width: 28rem) {
+  .site-header .wrap { flex-wrap: wrap; padding-block: 0.55rem; }
+  .nav { width: 100%; justify-content: stretch; }
+  .nav-stores { width: 100%; }
+  .nav-cta { flex: 1; justify-content: center; }
 }
 
 @media (max-width: 52rem) {
