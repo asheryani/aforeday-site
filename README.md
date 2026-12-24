@@ -13,9 +13,12 @@ The visual identity is Horizon, pre-dawn: indigo night `#070B16`, coral arc
 `#E06A3C` to `#FFC48A` and back. The arc path is the Horizon mark at
 viewBox `0 0 1000 200`: `M 36 132 Q 500 4 964 132`, stroke width 72.
 
-Beyond explaining the product, the site is the **App Store listing**: a privacy
-policy URL, a support URL, and a terms of use URL for the auto-renewable
-subscriptions (Pro Monthly and Pro Annual, no free trial).
+Beyond explaining the product, the site is the **App Store and Google Play
+listing**: a privacy policy URL, a support URL, and a terms of use URL for the
+auto-renewable subscriptions (Pro Monthly and Pro Annual, with no trial period).
+The home page links to the App Store
+(`https://apps.apple.com/app/id6804468993`) and to Google Play
+(`https://play.google.com/store/apps/details?id=de.neurotechai.aforeday`).
 
 ## Preview locally
 
@@ -105,9 +108,9 @@ in place.
 
 ## After it is live
 
-1. **App Store Connect**: privacy policy `https://aforeday.com/privacy.html`,
-   support `https://aforeday.com/support.html`, terms
-   `https://aforeday.com/terms.html`.
+1. **App Store Connect** and **Google Play Console**: privacy policy
+   `https://aforeday.com/privacy.html`, support `https://aforeday.com/support.html`,
+   terms `https://aforeday.com/terms.html`.
 2. **The app**: the privacy-policy link, the paywall’s terms link, and the
    feedback mail link should match this site.
 3. **Production**:    the privacy-policy version and effective time, after the site is live.
