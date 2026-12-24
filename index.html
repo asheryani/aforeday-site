@@ -49,6 +49,7 @@
           <a class="nav-cta" href="https://apps.apple.com/app/id6804468993">App Store</a>
           <a class="nav-cta" href="https://play.google.com/store/apps/details?id=de.neurotechai.aforeday">Google Play</a>
         </div>
+        <a class="nav-download" href="#download">Download</a>
       </nav>
     </div>
   </header>
@@ -60,8 +61,8 @@
         <div class="hero-copy">
           <p class="eyebrow">Daily assistant · iPhone and Android</p>
           <h1 id="hero-title">The day, already in view.</h1>
-          <p class="lede">Aforeday is a daily assistant for iPhone and Android. It works from the calendar on your phone, keeps places in view, can speak a reply, and prepares drafts for you to approve. Connect Gmail or Slack, and Waiting for you shows who is waiting on a reply.</p>
-          <div class="actions">
+          <p class="lede">Aforeday keeps your day in view: calendar, places, spoken replies, and drafts you approve. Connect Gmail or Slack to see who is waiting.</p>
+          <div class="actions" id="download">
             <a class="store-badge" href="https://apps.apple.com/app/id6804468993" aria-label="Download Aforeday on the App Store">
               <svg viewBox="0 0 18 18" aria-hidden="true" fill="currentColor"><path d="M13.2 9.4c0-1.8 1.5-2.7 1.6-2.8-0.9-1.3-2.2-1.4-2.7-1.5-1.1-0.1-2.2.7-2.8.7s-1.5-.7-2.4-.6c-1.2 0-2.4.7-3 1.9-1.3 2.2-.3 5.5.9 7.3.6.9 1.3 1.9 2.3 1.8.9 0 1.3-.6 2.4-.6s1.4.6 2.4.6 1.6-.9 2.2-1.8c.7-1 1-2 1-2.1-.1 0-1.9-.7-1.9-2.9zM11.5 4.2c.5-.6.8-1.4.7-2.2-.7 0-1.5.5-2 .1-.5.6-.9 1.5-.8 2.3.8.1 1.6-.4 2.1-1z"/></svg>
               <span class="store-copy"><small>Download on the</small><strong>App Store</strong></span>
@@ -75,7 +76,7 @@
               </svg>
               <span class="store-copy"><small>Get it on</small><strong>Google Play</strong></span>
             </a>
-            <a class="btn" href="#features">See what it does</a>
+            <a class="text-link" href="#features">See what it does</a>
           </div>
           <p class="fine">Pro Monthly and Pro Annual. No trial period. The price is shown in the app and in the App Store or Google Play before you subscribe.</p>
         </div>
@@ -124,7 +125,7 @@
           <article class="card reveal" style="--delay: 40ms">
             <span class="index">02</span>
             <h3>Calendar and reminders.</h3>
-            <p>On iPhone, calendar and reminders come through Apple EventKit, from the calendars and lists you allow. On Android, events come from the calendars you allow.</p>
+            <p>On iPhone, calendar and reminders come from the calendars and lists you allow. On Android, events come from the calendars you allow.</p>
           </article>
           <article class="card reveal" style="--delay: 80ms">
             <span class="index">03</span>
@@ -204,16 +205,16 @@
           <div class="section-head reveal">
             <p class="eyebrow">Privacy</p>
             <h2 id="privacy-title">In Frankfurt, and on the phone.</h2>
-            <p class="lede">The backend and the AI run on Amazon Web Services in Frankfurt, eu-central-1. Coordinates stay on the phone.</p>
+            <p class="lede">Replies and voice are handled securely in the European Union, from Frankfurt. Your coordinates stay on the phone.</p>
           </div>
           <div class="principles">
             <article class="card reveal">
               <h3>European Union</h3>
-              <p>Text uses Amazon Nova 2 Lite, model <code>amazon.nova-2-lite-v1:0</code>, through the EU inference profile <code>eu.amazon.nova-2-lite-v1:0</code>, called from Frankfurt (<code>eu-central-1</code>). A spoken reply’s text is sent to Amazon Polly in Frankfurt. We do not keep that audio.</p>
+              <p>When Aforeday writes a reply, that work happens securely in the European Union, starting in Frankfurt. A spoken reply is turned into audio there, and we do not keep that audio.</p>
             </article>
             <article class="card reveal" style="--delay: 60ms">
               <h3>Your voice</h3>
-              <p>In Talk mode your voice is streamed to Amazon in the EU and not kept; only the words are saved, as text. You sign in with Apple or with Google. Google is asked only for openid, email, and profile.</p>
+              <p>In Talk mode, your voice is sent securely to the European Union so Aforeday can listen and answer. The audio is not kept; only the words are saved, as text. You sign in with Apple or with Google. Google is asked only for basic account details, such as your name and email.</p>
             </article>
             <article class="card reveal" style="--delay: 120ms">
               <h3>Your places</h3>
